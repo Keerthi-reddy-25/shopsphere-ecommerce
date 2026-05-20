@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>ShopSphere</title>
+    <script>
+      // Redirect all 404s back to the index with the path as a hash
+      var path = window.location.pathname;
+      var search = window.location.search;
+      var base = '/shopsphere-ecommerce';
+      var route = path.replace(base, '') || '/';
+      window.location.replace(base + '/#' + route + search);
+    </script>
+  </head>
+  <body></body>
+</html>
